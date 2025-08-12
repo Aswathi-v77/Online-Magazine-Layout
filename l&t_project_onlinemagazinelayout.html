@@ -1,0 +1,157 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Coffee Moments Magazine</title>
+<style>
+    body {
+        margin: 0;
+        font-family: 'Segoe UI', sans-serif;
+        background-color: #f8f4f0;
+        color: #4b3832;
+    }
+
+    /* Header */
+    header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px 40px;
+        background-color: #d7b89c;
+    }
+    header .logo {
+        font-size: 1.8em;
+        font-weight: bold;
+    }
+    header nav a {
+        margin-left: 20px;
+        text-decoration: none;
+        color: #4b3832;
+        font-weight: 600;
+    }
+
+    /* Hero */
+    .hero {
+        position: relative;
+        text-align: center;
+        overflow: hidden;
+    }
+    .hero img {
+        width: 100%;
+        height: 400px;
+        object-fit: cover;
+        filter: brightness(80%);
+    }
+    .hero-text {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        color: white;
+        background-color: rgba(0, 0, 0, 0.4);
+        padding: 20px 30px;
+        border-radius: 8px;
+    }
+    .hero-text h1 {
+        margin: 0;
+        font-size: 2.5em;
+    }
+    .btn {
+        display: inline-block;
+        margin-top: 15px;
+        padding: 10px 25px;
+        background-color: #8b5e3c;
+        color: white;
+        text-decoration: none;
+        border-radius: 5px;
+    }
+
+    /* Features Section */
+    .features {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 20px;
+        padding: 40px;
+    }
+    .feature-card {
+        background-color: white;
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+        text-align: center;
+    }
+    .feature-card img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+    }
+    .feature-card h2 {
+        margin: 15px 0 5px;
+    }
+    .feature-card p {
+        padding: 0 15px 15px;
+        font-size: 0.95em;
+        color: #5a463f;
+    }
+
+    /* Footer */
+    footer {
+        text-align: center;
+        padding: 20px;
+        background-color: #d7b89c;
+        font-size: 0.9em;
+    }
+</style>
+</head>
+<body>
+
+<!-- Header -->
+<header>
+    <div class="logo">☕ Coffee Moments</div>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Magazine</a>
+        <a href="#">Brews</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<!-- Hero Section -->
+<section class="hero">
+    <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=1200" alt="Coffee cup">
+    <div class="hero-text">
+        <h1>Freshly Brewed Stories</h1>
+        <p>Your daily sip of coffee inspiration</p>
+        <a href="#" class="btn">Read More</a>
+    </div>
+</section>
+
+<!-- Features -->
+<section class="features">
+    <div class="feature-card">
+        <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?w=800" alt="Latte Art">
+        <h2>Latte Art Secrets</h2>
+        <p>Discover the craft behind stunning latte art from our expert baristas.</p>
+    </div>
+    <div class="feature-card">
+        <img src="https://images.unsplash.com/photo-1470337458703-46ad1756a187?w=800" alt="Coffee Beans">
+        <h2>Bean Origins</h2>
+        <p>From Ethiopia to Colombia — explore the journey of your favorite beans.</p>
+    </div>
+    <div class="feature-card">
+        <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=800&auto=format&fit=crop&q=80"
+     alt="Cozy Coffee Shop Interior">
+        <h2>Café Vibes</h2>
+        <p>Step inside the coziest coffee spots around the world.</p>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>© 2025 Coffee Moments Magazine — Brewing stories one cup at a time</p>
+</footer>
+
+</body>
+</html> 
